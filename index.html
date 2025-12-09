@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neet Notes</title>
+  <meta name="description" content="A modern platform for all your study materials." />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="Neet Notes" />
+  <meta property="og:description" content="A modern platform for all your study materials." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://neetnotes.netlify.app/" />
+  <meta property="og:image" content="https://neetnotes.netlify.app/assets/preview.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Neet Notes" />
+  <meta name="twitter:description" content="A modern platform for all your study materials." />
+  <meta name="twitter:image" content="https://neetnotes.netlify.app/assets/preview.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/favicon.png" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="app">
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+      <button id="toggleSidebar" class="icon-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="header-title">Neet Notes</div>
+      <button id="toggleTheme" class="icon-btn">
+        <i class="fas fa-moon"></i>
+      </button>
+    </header>
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <i class="fas fa-book-open"></i>
+          <span>Neet Notes</span>
+        </div>
+        <button id="toggleThemeDesktop" class="icon-btn">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+
+      <div class="search-container">
+        <i class="fas fa-search"></i>
+        <input type="text" id="search" placeholder="Search notes..." />
+      </div>
+
+      <nav id="tree" class="file-tree"></nav>
+
+      <div class="sidebar-footer">
+        <div class="tree-actions">
+          <button id="collapseAll" class="icon-btn" title="Collapse all">
+            <i class="fas fa-compress-alt"></i>
+          </button>
+          <button id="expandAll" class="icon-btn" title="Expand all">
+            <i class="fas fa-expand-alt"></i>
+          </button>
+        </div>
+        <div class="app-version">v2.0</div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="content">
+      <div id="viewer" class="content-viewer">
+        <div class="welcome-screen">
+          <div class="welcome-content">
+            <h1>Welcome to Neet Notes <span class="wave">👋</span></h1>
+            <p>Select a file from the sidebar to get started.</p>
+            <p>All your study materials are organized in folders. Built with ❤️ by Dev Bhakat.</p>
+            
+            <div class="features-grid">
+              <div class="feature-card">
+                <i class="fas fa-search"></i>
+                <h3>Universal Search</h3>
+                <p>Find anything across all your study materials quickly.</p>
+              </div>
+              <div class="feature-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Multi-Device</h3>
+                <p>Works perfectly on desktop, tablet, and mobile.</p>
+              </div>
+              <div class="feature-card">
+                <i class="fas fa-file"></i>
+                <h3>All File Types</h3>
+                <p>Supports PDFs, images, documents, and more.</p>
+              </div>
+              <div class="feature-card">
+                <i class="fas fa-palette"></i>
+                <h3>Smart Themes</h3>
+                <p>Beautiful light and dark themes that are easy on the eyes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Mobile Sidebar Overlay -->
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+    <!-- Loading Indicator -->
+    <div id="loading" class="loading-indicator">
+      <div class="loading-spinner"></div>
+      <p>Loading content...</p>
+    </div>
+  </div>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/markdown-it-footnote@3.0.3/dist/markdown-it-footnote.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/markdown-it-task-lists@2.1.1/dist/markdown-it-task-lists.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/markdown-it-container@3.0.0/dist/markdown-it-container.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+  
+  <!-- PDF.js for PDF rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+</html>
